@@ -1,0 +1,60 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #172033;
+    line-height: 1.6;
+}
+.site-header {
+    background: #eaf6fb;
+    padding: 24px 6%;
+    border-bottom: 2px solid navy;
+}
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+a { color: #123c70; }
+a:hover { color: #075b36; }
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+h1 { text-align: center; }
+.header-content h1 { margin: 4px 0; }
+.profile-picture, img {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 12px auto;
+    border: 3px solid navy;
+}
+.profile-picture { width: 180px; border-radius: 8px; }
+p { color: darkgreen; font-size: 18px; }
+.intro-line, .contact-line, .eyebrow, .section-label, .muted { color: #31465c; }
+.eyebrow, .section-label { font-size: 13px; letter-spacing: 1.2px; font-weight: bold; }
+main { max-width: 900px; margin: 28px auto; padding: 0 18px; }
+.content-card {
+    background: #ffffff;
+    padding: 22px 26px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.10);
+}
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+.skill-panel { background: #f0f0f0; padding: 14px 18px; border-radius: 8px; }
+ul, ol { background-color: #f0f0f0; padding: 20px 40px; }
+.project-list li { margin-bottom: 20px; }
+.timeline-item { display: flex; gap: 14px; }
+.timeline-dot { width: 12px; height: 12px; border-radius: 50%; background: navy; margin-top: 9px; flex: 0 0 auto; }
+.email-button { display: inline-block; background: navy; color: white; padding: 8px 16px; border-radius: 6px; text-decoration: none; }
+footer { text-align: center; padding: 20px; }
+footer p { font-size: 14px; }
+@media (max-width: 600px) { .content-card { padding: 18px; } .header-content { text-align: center; } }
